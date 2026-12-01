@@ -1,6 +1,7 @@
+from launch_cli import launch_cli
 
 def main():
-    print("Hello world!")
+    launch_cli()
 
 
 if __name__ == "__main__":
