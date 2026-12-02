@@ -9,9 +9,10 @@ def get_ledger():
     except FileExistsError:
         print("Existing ledger found - " + str(Path.cwd()) + "\\ledger.txt")
 
-def launch_cli():
+def launch_cli() -> Ledger:
     print("Welcome to BART - The Bank Charting App")
     print("Searching for existing ledger...")
     get_ledger()
     ledger = Ledger()
-    ledger.get_categories()
+
+    return ledger
